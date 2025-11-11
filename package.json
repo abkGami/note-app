@@ -1,5 +1,6 @@
 {
   "name": "note-app",
+  "slug": "note-app",
   "version": "1.0.0",
   "main": "index.ts",
   "scripts": {
@@ -10,6 +11,8 @@
   },
   "dependencies": {
     "expo": "~54.0.23",
+    "expo-dev-client": "~6.0.17",
+    "expo-linear-gradient": "~13.0.1",
     "expo-status-bar": "~3.0.8",
     "react": "19.1.0",
     "react-native": "0.81.5"
